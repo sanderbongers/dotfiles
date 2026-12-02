@@ -44,6 +44,9 @@ both profiles. JetBrains Backup and Sync stays off. Whole folders (`codestyles`,
 settings files are linked, because the rest is machine state. Add a file there when it holds a setting, then run
 `bin/link`.
 
+Project defaults live in `options/project.default.xml` (File > New Projects Setup). PhpStorm applies them only to a
+project without `.idea` that is not in Recent Projects.
+
 Plugins are listed in `packages/phpstorm/plugins.txt`. `bin/install-packages` and `bin/update` install missing ones and
 skip that step while PhpStorm runs. PhpStorm asks once to accept third-party plugins on its first launch. `bin/doctor`
 warns about uncommitted settings and about a newer `PhpStorm*` config folder. After a major upgrade, rename the version
