@@ -19,7 +19,7 @@ Existing Fish configuration is moved to Trash. Symlinks are left untouched.
 ## Commands
 
 ```fish
-bin/update            # Pull, install and upgrade packages and PhpStorm plugins, relink dotfiles, update Fish plugins
+bin/update            # Pull, install and upgrade packages, install missing PhpStorm plugins, relink dotfiles, update Fish plugins
 bin/dump-packages     # Save installed Homebrew packages to Brewfiles and PhpStorm plugins to packages/phpstorm
 bin/install-packages  # Install missing Homebrew packages and PhpStorm plugins, without upgrading existing ones
 bin/doctor            # Check system for potential problems

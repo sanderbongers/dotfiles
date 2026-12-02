@@ -1,0 +1,9 @@
+<application>
+  <component name="DoNotAskAppManager">
+    <option name="idToDisplayName">
+      <map>
+        <entry key="PHP Plugin Suggestion" value="PHP Plugin suggestions" />
+      </map>
+    </option>
+  </component>
+</application>

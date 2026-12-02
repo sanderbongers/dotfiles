@@ -6,11 +6,13 @@ EventLogAllowedList.xml
 actionSummary.xml
 agent.xml
 air*.xml
+dailyLocalStatistics.xml
 databaseDrivers.xml
 features.usage.statistics.xml
 find.xml
 gitlab.xml
 ide.general.local.xml
+inline.factors.completion.xml
 llm.*.xml
 log-categories.xml
 nodejs.xml
@@ -23,6 +25,7 @@ trace_license_storage.xml
 trusted-paths.xml
 updates.xml
 usage.statistics.xml
+web-types-npm-loader.xml
 window.layouts.xml
 window.state.xml
 wsl-survey.xml
