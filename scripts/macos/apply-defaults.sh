@@ -100,6 +100,7 @@ defaults write -g NSAutomaticSpellingCorrectionEnabled -bool false
 defaults write -g WebAutomaticSpellingCorrectionEnabled -bool false
 
 # Trackpad
+defaults write -g com.apple.trackpad.scaling -float 2.5
 defaults -currentHost write -g com.apple.mouse.tapBehavior -int 1
 defaults write com.apple.AppleMultitouchTrackpad Clicking -bool true
 defaults write com.apple.driver.AppleBluetoothMultitouch.trackpad Clicking -bool true
