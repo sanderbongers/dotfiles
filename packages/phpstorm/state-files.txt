@@ -17,9 +17,11 @@ llm.*.xml
 log-categories.xml
 nodejs.xml
 other.xml
+path.macros.xml
 php-tools.xml
 profilerRunConfigurations.xml
 recentProjects.xml
+runner.layout.xml
 settingsSync.xml
 trace_license_storage.xml
 trusted-paths.xml
