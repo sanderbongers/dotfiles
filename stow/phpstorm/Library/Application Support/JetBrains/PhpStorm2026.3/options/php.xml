@@ -1,0 +1,3 @@
+<application>
+  <component name="PhpAutoImport" global_function_behavior="PREFER_FQN" import_on_paste="ALL" />
+</application>
