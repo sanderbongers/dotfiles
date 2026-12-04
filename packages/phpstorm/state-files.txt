@@ -23,6 +23,7 @@ profilerRunConfigurations.xml
 recentProjects.xml
 runner.layout.xml
 settingsSync.xml
+settingsSyncLocal.xml
 trace_license_storage.xml
 trusted-paths.xml
 updates.xml
